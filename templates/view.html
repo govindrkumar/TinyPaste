@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>
+            Tiny Paste
+        </title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+
+    <body class="pb-16">
+        <nav class="navbar">
+            <div class="logo bg-blue-600 text-white py-5x px-7 text-3xl font-bold">
+                Tiny Paste
+            </div>
+        </nav>
+
+        <div class="main-content max-w-[500px] mx-auto bg-[#FFDAB9] mt-5 p-2 rounded">
+            <h1 class="title font-['Helvetica'] text-[22px]">
+                {{ title }}
+            </h1> <br>
+            <div class="whitespace-pre-wrap text-[17px]">
+                {{ content }}
+            </div>
+
+            <br>
+            <a href="/" class = "no-underline text-inherit cursor-pointer select-none">
+                <button type="submit" class ="button bg-blue-600 text-white px-4 py-2 rounded">+ Create New Paste </button>
+            </a>
+            <button type="button" onclick = "navigator.clipboard.writeText(window.location.href); this.innerText = 'Copied!'" class=" button bg-blue-600 text-white px-4 py-2 rounded cursor-pointer select-none">Copy Link</button>
+        </div>
+
+
+        
+    </body>
+    <footer class="bg-gray-200 font-['Monospace'] fixed bottom-0 left-0 w-full">
+        A project by Govind Kumar Singh.
+    </footer>
+
+</html>
