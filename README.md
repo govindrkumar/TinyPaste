@@ -1,6 +1,8 @@
 # TinyPaste
 A text sharing service, which allows users to share their text with link to each other. It is a **Server side rendered application**. 
 
+<img width="954" height="714" justify-items:center alt="quickshot_261219_195606" src="https://github.com/user-attachments/assets/0adfaedf-ac0b-43fc-a161-49ad75f231fa" />
+
 ## Tech Stack:
 1. Python
 2. FastAPI
